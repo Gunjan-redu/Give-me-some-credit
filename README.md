@@ -1,7 +1,5 @@
 # Give-me-some-credit
 
-# Credit Default Risk Prediction
-
 ## Overview
 Built a machine learning model to predict borrower default risk using the 
 Give Me Some Credit dataset from Kaggle.
