@@ -15,7 +15,7 @@ Give Me Some Credit dataset from Kaggle.
 - Matplotlib, Seaborn
 
 ## Links
-- [Kaggle Notebook](paste your kaggle notebook link here)
+- [Kaggle Notebook](https://www.kaggle.com/code/gunjanredu/give-me-some-credit)
 - [Dataset](https://www.kaggle.com/competitions/GiveMeSomeCredit)
 
 ## Steps
